@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: ItemUpgradeTip
 ## Notes: Add information to item tooltips for item upgrade costs
 ## OptionalDeps: _DebugLog, GW2_UI
